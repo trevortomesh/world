@@ -1,0 +1,18 @@
+{
+  "map": {
+    "width": 10,
+    "height": 10
+  },
+  "agents": [
+    { "name": "A", "symbol": "A", "x": 5, "y": 5 },
+    { "name": "B", "symbol": "B", "x": 5, "y": 6 }
+  ],
+  "interactions": {
+    "A meets B": "A becomes B",
+    "B meets A": "B becomes A",
+    "A meets A": "Both pause for 1 turn"
+  },
+  "movement": {
+    "strategy": "random"
+  }
+}
